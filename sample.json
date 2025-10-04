@@ -1,0 +1,15 @@
+[
+  {"ts": 1732905600000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905630000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905660000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905690000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905720000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+
+  {"ts": 1732932000000, "user": "bob", "event": "login", "ip": "172.16.0.5", "status": "success"},
+  {"ts": 1732932060000, "user": "bob", "event": "file_access", "file": "confidential.pdf", "action": "download"},
+  
+  {"ts": 1732935600000, "user": "charlie", "event": "login", "ip": "192.168.1.10", "status": "success"},
+  {"ts": 1732935660000, "user": "charlie", "event": "login", "ip": "192.168.1.11", "status": "success"},
+
+  {"ts": 1732969200000, "user": "dave", "event": "login", "ip": "10.0.0.50", "status": "success"}
+]

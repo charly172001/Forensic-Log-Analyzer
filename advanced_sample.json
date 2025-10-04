@@ -1,0 +1,41 @@
+[
+  {"ts": 1732905600000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905630000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905660000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905690000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+  {"ts": 1732905720000, "user": "alice", "event": "login", "ip": "10.0.0.1", "status": "failed"},
+
+  {"ts": 1732932000000, "user": "bob", "event": "login", "ip": "172.16.0.5", "status": "success"},
+  {"ts": 1732932060000, "user": "bob", "event": "file_access", "meta": {"file": "confidential.pdf", "action": "download"}},
+  
+  {"ts": 1732935600000, "user": "charlie", "event": "login", "ip": "192.168.1.10", "status": "success"},
+  {"ts": 1732935660000, "user": "charlie", "event": "login", "ip": "192.168.1.11", "status": "success"},
+
+  {"ts": 1732969200000, "user": "dave", "event": "login", "ip": "10.0.0.50", "status": "success"},
+
+  {"ts": 1732970000000, "user": "eve", "event": "login", "ip": "203.0.113.1", "status": "success"},
+  {"ts": 1732971000000, "user": "eve", "event": "login", "ip": "198.51.100.1", "status": "success"},
+  
+  {"ts": 1732972000000, "user": "frank", "event": "login", "ip": "10.0.0.100", "status": "success"},
+  {"ts": 1732973000000, "user": "frank", "event": "admin_access", "ip": "10.0.0.100", "status": "admin_access"},
+  
+  {"ts": 1732974000000, "user": "grace", "event": "login", "ip": "10.0.0.200", "status": "success"},
+  {"ts": 1732974100000, "user": "grace", "event": "file_access", "meta": {"file": "small_doc.pdf", "action": "download"}},
+  {"ts": 1732974200000, "user": "grace", "event": "file_access", "meta": {"file": "medium_data.csv", "action": "download"}},
+  {"ts": 1732974300000, "user": "grace", "event": "file_access", "meta": {"file": "large_database.sql", "action": "download"}},
+  {"ts": 1732974400000, "user": "grace", "event": "file_access", "meta": {"file": "bulk_export.zip", "action": "bulk_download"}},
+  {"ts": 1732974500000, "user": "grace", "event": "file_access", "meta": {"file": "doc1.pdf", "action": "download"}},
+  {"ts": 1732974600000, "user": "grace", "event": "file_access", "meta": {"file": "doc2.pdf", "action": "download"}},
+  {"ts": 1732974700000, "user": "grace", "event": "file_access", "meta": {"file": "doc3.pdf", "action": "download"}},
+  {"ts": 1732974800000, "user": "grace", "event": "file_access", "meta": {"file": "doc4.pdf", "action": "download"}},
+  {"ts": 1732974900000, "user": "grace", "event": "file_access", "meta": {"file": "doc5.pdf", "action": "download"}},
+  {"ts": 1732975000000, "user": "grace", "event": "file_access", "meta": {"file": "doc6.pdf", "action": "download"}},
+  {"ts": 1732975100000, "user": "grace", "event": "file_access", "meta": {"file": "doc7.pdf", "action": "download"}},
+  {"ts": 1732975200000, "user": "grace", "event": "file_access", "meta": {"file": "doc8.pdf", "action": "download"}},
+  {"ts": 1732975300000, "user": "grace", "event": "file_access", "meta": {"file": "doc9.pdf", "action": "download"}},
+  {"ts": 1732975400000, "user": "grace", "event": "file_access", "meta": {"file": "doc10.pdf", "action": "download"}},
+  
+  {"ts": 1732976000000, "user": "henry", "event": "login", "ip": "10.0.0.300", "status": "success"},
+  {"ts": 1732976100000, "user": "alice", "event": "file_access", "ip": "10.0.0.300", "meta": {"file": "sensitive_data.txt", "action": "read"}},
+  {"ts": 1732976200000, "user": "alice", "event": "sensitive_action", "ip": "10.0.0.300", "meta": {"action": "modify_permissions"}}
+]
